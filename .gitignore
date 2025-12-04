@@ -1,0 +1,57 @@
+# Ignore all files by default
+*
+
+# Allow scripts directory
+!scripts/
+!scripts/**
+
+# Allow slurm_scripts directory
+!slurm_scripts/
+!slurm_scripts/**
+
+# Allow .github directory for documentation
+!.github/
+!.github/**
+
+# Allow specific figures directory with PNGs only
+!figures/
+!figures/hybrid_theta_analysis/
+!figures/hybrid_theta_analysis/*.png
+
+# Allow documentation files
+!README.md
+!.gitignore
+
+# Ignore Python cache and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ignore logs
+logs/
+*.log
+*.out
+*.err
+
+# Ignore results and data directories
+results/
+data/
+
+# Ignore environment files
+.env
+.venv
+env/
+venv/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
