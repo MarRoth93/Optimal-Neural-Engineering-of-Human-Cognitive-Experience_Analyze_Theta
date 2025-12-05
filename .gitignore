@@ -9,9 +9,6 @@
 !slurm_scripts/
 !slurm_scripts/**
 
-# Allow .github directory for documentation
-!.github/
-!.github/**
 
 # Allow specific figures directory with PNGs only
 !figures/
