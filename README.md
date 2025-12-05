@@ -161,15 +161,6 @@ Two neural network models evaluate reconstruction quality:
 
 ## Development Notes
 
-### Path Convention
-
-All scripts use a dual-path structure:
-```python
-DATA_DIR = Path('/home/rothermm/brain-diffuser')  # Parent project
-OUTPUT_BASE = Path('/home/rothermm/brain-diffuser-analyze-theta')  # This project
-```
-
-**Never hardcode absolute paths** - always derive from these base paths.
 
 ### Subject Formatting
 
@@ -177,33 +168,7 @@ OUTPUT_BASE = Path('/home/rothermm/brain-diffuser-analyze-theta')  # This projec
 - Directory format: `subj01`, `subj02`, `subj05`, `subj07`
 - Use: `f"subj{sub:02d}"` for consistent formatting
 
-### SLURM Environment
 
-Standard activation in all job scripts:
-```bash
-module load miniconda
-source $CONDA_ROOT/bin/activate
-eval "$(conda shell.bash hook)"
-conda activate brain-diffuser
-```
-
-## Citation
-
-If you use this work, please cite both this extension and the original parent repository:
-
-```bibtex
-@article{roth2024optimal,
-  title={Optimal Neural Engineering of Human Cognitive Experience},
-  author={Roth, Marco and ...},
-  journal={...},
-  year={2024},
-  note={GitHub: https://github.com/MarRoth93/Optimal-Neural-Engineering-of-Human-Cognitive-Experience}
-}
-```
-
-## License
-
-[Specify license - typically should match parent repository]
 
 ## Contact
 
